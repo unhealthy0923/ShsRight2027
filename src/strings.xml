@@ -26,7 +26,7 @@
     <string name="login_id_label">ID</string>
     <string name="login_password_label">비밀번호</string>
     <string name="login_submit">로그인</string>
-    <string name="login_error">비밀번호가 올바르지 않습니다.</string>
+    <string name="login_error">ID 또는 비밀번호가 올바르지 않습니다.</string>
     <string name="login_back">대문으로 돌아가기</string>
     <string name="menu_page_title">응답하라 1998 메뉴</string>
     <string name="menu_page_heading">접속 완료</string>
