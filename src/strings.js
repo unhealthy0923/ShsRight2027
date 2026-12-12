@@ -3,7 +3,7 @@ const resourceUrl = new URL("strings.xml", scriptUrl);
 const siteFolder = window.location.pathname.split("/").includes("2027") ? "2027" : "1979";
 const main = document.querySelector(".main");
 
-if (main) {
+if (main && !main.hasAttribute("data-no-back-button")) {
     const backButton = document.createElement("button");
     const homeUrl = new URL(`../${siteFolder}/inbox/main.html`, scriptUrl);
 
