@@ -283,6 +283,10 @@ body.landing-page .portal-grid {
     font-size: 14px;
 }
 
+.portal-grid h2.portal-menu-login {
+    margin-top: 24px;
+}
+
 .portal-enter {
     width: fit-content;
     max-width: 100%;
