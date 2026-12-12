@@ -284,7 +284,7 @@ body.landing-page .portal-grid {
 }
 
 .portal-grid h2.portal-menu-login {
-    margin-top: 24px;
+    margin-top: 12px;
 }
 
 .portal-enter {
@@ -365,6 +365,15 @@ body.landing-page .portal-grid {
 .login-back {
     display: inline-block;
     margin-top: 18px;
+}
+
+.login-page .portal-footer {
+    flex-direction: row;
+    align-items: center;
+}
+
+.login-page .login-back {
+    margin-top: 0;
 }
 
 .portal-prompt {
