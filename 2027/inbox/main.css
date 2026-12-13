@@ -4,7 +4,10 @@
     padding-bottom: 20px;
 }
 
-.main > hr:last-of-type + div[data-string="footer_prompt"] {
-    padding-top: 0px;
-    padding-bottom: 4px;
+.main.bbs-menu-shell {
+    padding-bottom: 2px;
+}
+
+.bbs-command-footer hr {
+    margin: 2px 0;
 }

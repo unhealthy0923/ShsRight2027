@@ -94,7 +94,7 @@ h1 {
 
 hr {
     height: 1px;
-    margin: 20px 0;
+    margin: 2px 2px;
     border: 0;
     border-top: 1px dashed var(--rule);
 }
@@ -121,7 +121,7 @@ button {
     flex-wrap: wrap;
     align-items: center;
     gap: 4px 14px;
-    margin-top: 12px;
+    margin-top: 2px;
     padding-top: 8px;
     border-top: 1px solid var(--rule);
     color: var(--text);
@@ -484,10 +484,6 @@ button:hover {
     font-weight: 400;
     text-align: left;
     padding-bottom: 8px;
-}
-
-.main > hr:last-of-type + div[data-string="footer_prompt"] {
-    padding-bottom: 10px;
 }
 
 .bbs-service-menu {
