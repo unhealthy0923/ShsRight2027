@@ -579,11 +579,39 @@ button:hover {
 }
 
 .post-list th:nth-child(2) {
-    width: 18%;
+    width: auto;
 }
 
 .post-list th:last-child {
     width: 20%;
+}
+
+.post-detail-meta {
+    margin: 0;
+    border-top: 1px solid var(--rule);
+}
+
+.post-detail-meta > div {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px dotted var(--rule);
+}
+
+.post-detail-meta dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.post-detail-content {
+    min-height: 180px;
+    white-space: pre-wrap;
+}
+
+.post-empty-content,
+.post-status {
+    margin: 12px 0;
 }
 
 .sent-post-list th:nth-child(2) {
@@ -655,7 +683,7 @@ body.reading .text {
     }
 
     .post-list th:nth-child(2) {
-        width: 18%;
+        width: auto;
     }
 
     .post-list th:last-child {

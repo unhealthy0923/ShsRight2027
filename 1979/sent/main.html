@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap" rel="stylesheet">
     <script src="../../src/strings.js" defer></script>
+    <script src="../../src/posts.js" defer></script>
 
 </head>
 <body>
@@ -24,8 +25,9 @@
                     <th scope="col">수신자</th>
                 </tr>
             </thead>
-            <tbody></tbody>
+            <tbody data-post-list="posts.json" data-post-detail-url="post.html"></tbody>
         </table>
+        <p class="post-status" data-post-status role="status" hidden></p>
         <hr size="2" color="white">
         <div data-string="footer_prompt">정보찾기(FIND,FF) 직접이동(GO) 재접속(LOG) 접속종료(X,BYE) 기타(Z)</div>
     </div>

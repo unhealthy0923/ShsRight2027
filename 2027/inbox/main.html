@@ -6,6 +6,7 @@
     <title data-string="site_title">응답하라 1998</title>
     <link rel="stylesheet" type="text/css" href="main.css">
     <script src="../../src/strings.js" defer></script>
+    <script src="../../src/posts.js" defer></script>
 
 </head>
 <body>
@@ -21,14 +22,9 @@
                     <th scope="col" data-string="table_sender">발신자</th>
                 </tr>
             </thead>
-            <tbody>
-                <tr>
-                    <td>1</td>
-                    <td><a href="./hsmsg/main.html">우와~ 진짜 2027년이라니~ 깜놀!</a></td>
-                    <td>해숭이</td>
-                </tr>
-            </tbody>
+            <tbody data-post-list="posts.json" data-post-detail-url="./hsmsg/main.html"></tbody>
         </table>
+        <p class="post-status" data-post-status role="status" hidden></p>
         <hr size="2" color="white">
         <div data-string="footer_prompt">정보찾기(FIND,FF) 직접이동(GO) 재접속(LOG) 접속종료(X,BYE) 기타(Z)</div>
     </div>

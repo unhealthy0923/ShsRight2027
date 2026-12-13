@@ -91,3 +91,9 @@ Project-related conversation summaries. New entries are appended after substanti
 - Raised shared mobile body text from 15px to 16px and post-list table text from 14px to 16px, including the 2027 message page and other inbox lists.
 - Kept secondary mobile copy at a readable minimum of 14px and raised the connection-info line to 16px.
 - Confirmed pages use the shared `src/retro.css`; ran `git diff --check`.
+
+## 2026-12-13 — JSON-Driven Post Lists and Details
+
+- Moved the 2027 received message and existing 1979 drawing post into per-list `posts.json` files; added empty data files for currently empty lists.
+- Added shared `src/posts.js` rendering for list rows and matching post details. The 2027 list opens its `hsmsg` detail page; 1979 drawing, fanfiction, other, and sent lists open local detail pages that read the same JSON.
+- Updated the project structure notes and ran JavaScript, JSON, link-path, and diff checks.
