@@ -10,7 +10,7 @@ if (main && !main.hasAttribute("data-no-back-button")) {
     backButton.type = "button";
     backButton.className = "back-button";
     backButton.dataset.string = "back_button";
-    backButton.textContent = "BACK";
+    backButton.textContent = "뒤로가기";
     backButton.setAttribute("aria-label", "Back");
     backButton.addEventListener("click", () => {
         if (window.history.length > 1) {
