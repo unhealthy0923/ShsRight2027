@@ -1,1 +1,9 @@
 ﻿@import url("../../src/retro.css");
+/* Keep the detail title and command footer evenly spaced around the rules. */
+.post-detail .bbs-menu-heading {
+    padding-bottom: 20px;
+}
+
+.main > hr:last-of-type + div[data-string="footer_prompt"] {
+    padding-top: 12px;
+}
