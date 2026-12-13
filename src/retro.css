@@ -480,6 +480,7 @@ button:hover {
     font-size: 20px;
     font-weight: 400;
     text-align: left;
+    padding-bottom: 8px;
 }
 
 .bbs-service-menu {
