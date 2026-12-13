@@ -20,7 +20,6 @@
     <string name="login_connection_user">접속자 : GUEST</string>
     <string name="back_button">← 뒤로가기</string>
     <string name="footer_prompt">정보찾기(FIND,FF) 직접이동(GO) 재접속(LOG) 접속종료(X,BYE) 기타(Z)</string>
-    <string name="footer_selection">&gt;선택</string>
     <string name="table_number">번호</string>
     <string name="table_prefix">말머리</string>
     <string name="table_title">제목</string>
