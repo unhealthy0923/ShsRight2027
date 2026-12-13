@@ -476,11 +476,18 @@ button:hover {
 }
 
 .bbs-menu-heading {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 12px;
     margin: 0;
     font-size: 20px;
     font-weight: 400;
     text-align: left;
     padding-bottom: 8px;
+}
+
+.main > hr:last-of-type + div[data-string="footer_prompt"] {
+    padding-bottom: 10px;
 }
 
 .bbs-service-menu {
