@@ -85,3 +85,9 @@ Project-related conversation summaries. New entries are appended after substanti
 
 - Changed the shared connection-info line on pages under `2027/` to show `접속자 : 2027혜성부인♡`.
 - Kept the `1979/` visitor and login guest labels unchanged.
+
+## 2026-12-13 — Mobile Typography Consistency
+
+- Raised shared mobile body text from 15px to 16px and post-list table text from 14px to 16px, including the 2027 message page and other inbox lists.
+- Kept secondary mobile copy at a readable minimum of 14px and raised the connection-info line to 16px.
+- Confirmed pages use the shared `src/retro.css`; ran `git diff --check`.

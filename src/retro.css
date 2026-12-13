@@ -621,7 +621,7 @@ body.reading .text {
 @media (max-width: 680px) {
     body {
         padding: 10px;
-        font-size: 15px;
+        font-size: 16px;
     }
 
     .main {
@@ -636,18 +636,18 @@ body.reading .text {
     .title_right {
         position: static;
         margin: 8px 0 12px;
+        font-size: 14px;
         text-align: left;
     }
 
     .text {
         padding: 14px 12px;
-        font-size: 15px;
     }
 
     .post-list th,
     .post-list td {
         padding: 8px 4px;
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .post-list th:first-child {
@@ -674,11 +674,11 @@ body.reading .text {
     }
 
     .bbs-notice h2 {
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .bbs-notice p {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .portal-grid {
@@ -700,8 +700,12 @@ body.reading .text {
         font-size: clamp(22px, 7vw, 30px);
     }
 
-    body.landing-page .portal-kicker {
-        font-size: 11px;
+    .portal-kicker {
+        font-size: 14px;
+    }
+
+    .portal-footer {
+        font-size: 14px;
     }
 
     body.landing-page .portal-menu > p,
@@ -709,6 +713,14 @@ body.reading .text {
     body.landing-page .portal-enter,
     body.landing-page .portal-footer {
         font-size: 14px;
+    }
+
+    .portal-topbar {
+        font-size: 14px;
+    }
+
+    .connection-info {
+        font-size: 16px;
     }
 
     body.landing-page .portal-grid {
