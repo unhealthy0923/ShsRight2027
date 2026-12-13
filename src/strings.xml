@@ -13,7 +13,7 @@
     <string name="menu_page_heading">내 프로필</string>
     <string name="menu_page_welcome_title">응답하라 1998에 오신 것을 환영합니다</string>
     <string name="menu_page_help_title">이용 안내</string>
-    <string name="menu_page_help">원하는 번호 메뉴를 선택하면 해당 게시판으로 이동합니다.</string>
+    <string name="menu_page_help">원하는 메뉴를 선택하면 해당 게시판으로 이동합니다.</string>
     <string name="connection_info_title">접속 정보</string>
     <string name="connection_user">접속자 : 해숭이</string>
     <string name="connection_user_2027">접속자 : 2027셩뷘♡</string>
