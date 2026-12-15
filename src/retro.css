@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "DungGeunMo";
+    src: url("./DungGeunMo.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     color-scheme: dark;
     --screen: #000080;
@@ -26,7 +34,7 @@ body {
     background-color: var(--screen);
     background-image: none;
     color: var(--text);
-    font-family: Consolas, "D2Coding", "Courier New", monospace;
+    font-family: "DungGeunMo", monospace;
     font-size: 16px;
     line-height: 1.65;
 }
