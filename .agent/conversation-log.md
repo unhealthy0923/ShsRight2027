@@ -92,13 +92,9 @@ Project-related conversation summaries. New entries are appended after substanti
 - Kept secondary mobile copy at a readable minimum of 14px and raised the connection-info line to 16px.
 - Confirmed pages use the shared `src/retro.css`; ran `git diff --check`.
 
-## 2026-12-13 — JSON-Driven Post Lists and Details
+## 2026-12-17 — Landing Screen Scrollbar
 
-- Moved the 2027 received message and existing 1979 drawing post into per-list `posts.json` files; added empty data files for currently empty lists.
-- Added shared `src/posts.js` rendering for list rows and matching post details. The 2027 list opens its `hsmsg` detail page; 1979 drawing, fanfiction, other, and sent lists open local detail pages that read the same JSON.
-- Updated the project structure notes and ran JavaScript, JSON, link-path, and diff checks.
-
-## 2026-12-13 — Mobile Post Readability
-
-- Added viewport metadata to inbox and sent-list pages that lacked it, so mobile browsers use the shared responsive font sizing instead of scaling down a desktop layout.
-- Verified at a 390px mobile viewport that 2027 and 1979 list text and post content render at 16px, matching the “메일 보내기” link; ran `git diff --check`.
+- The user asked to rename the main-menu item `3. 기타` to `3. 영상`.
+- Changed the shared menu string only; its existing `other/main.html` destination remains unchanged.
+- Made the CRT monitor's landing-page screen show a persistent vertical scrollbar inside the monitor overlay.
+- Styled the scrollbar in the existing navy-and-white palette and validated the stylesheet diff.

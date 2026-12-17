@@ -189,7 +189,22 @@ body.landing-page .portal-shell {
     margin: 0;
     padding: clamp(8px, 1.5vw, 18px);
     border: 2px solid var(--rule);
-    overflow-y: auto;
+    overflow-y: scroll;
+    scrollbar-color: #ffffff #000080;
+    scrollbar-width: auto;
+}
+
+body.landing-page .portal-shell::-webkit-scrollbar {
+    width: 14px;
+}
+
+body.landing-page .portal-shell::-webkit-scrollbar-track {
+    background: #000080;
+}
+
+body.landing-page .portal-shell::-webkit-scrollbar-thumb {
+    border: 2px solid #000080;
+    background: #ffffff;
 }
 
 .portal-topbar,
