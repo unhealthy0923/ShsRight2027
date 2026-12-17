@@ -98,3 +98,9 @@ Project-related conversation summaries. New entries are appended after substanti
 - Changed the shared menu string only; its existing `other/main.html` destination remains unchanged.
 - Made the CRT monitor's landing-page screen show a persistent vertical scrollbar inside the monitor overlay.
 - Styled the scrollbar in the existing navy-and-white palette and validated the stylesheet diff.
+
+## 2026-12-17 — Separate 1979 Post Headers
+
+- The user requested separate number, header, title, and sender fields for 1979 inbox posts.
+- Added the `header` field to the existing drawing post and split its bracketed prefix from the title. Updated 1979 inbox lists and detail pages to render the four fields separately; required the header field for those pages while preserving the 2027 and sent-mail schemas.
+- Updated the project structure notes and validated the JSON and shared post renderer.

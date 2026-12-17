@@ -60,9 +60,9 @@ LILLY/
 - `index.html` is the GitHub Pages entry point. Its primary action links to `login/index.html`.
 - The title page currently exposes login rather than the signup form. The previous Google Form URL is not shown on the title page.
 - `1979/inbox/main.html` is the site's main menu; section links lead to `fanfiction/main.html`, `drawing/main.html`, and `other/main.html` (displayed as `3. 영상`).
-- Drawing, fanfiction, and other post lists share three columns: number, title, and sender.
-- Each 1979 inbox section and the sent list load `number`, `title`, `sender`, and `content` from their local `posts.json`. Their `post.html` detail views read from that same JSON file. The 1979 inbox root remains a category menu. The 2027 inbox list and `hsmsg/main.html` share `2027/inbox/posts.json`.
-- Add posts by appending objects with those four fields to the relevant JSON array. For the sent list, `sender` contains the recipient shown under `수신자`.
+- Drawing, fanfiction, and other post lists show four columns: number, header, title, and sender.
+- Each 1979 inbox section loads `number`, `header`, `title`, `sender`, and `content` from its local `posts.json`; its `post.html` detail view displays those fields separately. The 1979 sent list retains `number`, `title`, `sender`, and `content`, with `sender` shown as the recipient. The 1979 inbox root remains a category menu. The 2027 inbox list and `hsmsg/main.html` share `2027/inbox/posts.json` and retain their existing fields.
+- Add 1979 inbox posts with `number`, `header`, `title`, `sender`, and `content` fields. Sent-mail and 2027 posts retain their existing four-field schema. For the sent list, `sender` contains the recipient shown under `수신자`.
 - `src/posts.js` renders list rows and detail fields from JSON.
 - Each section stylesheet imports `src/retro.css` using a relative path from its own directory.
 - Pages load `src/strings.js`. It reads `src/strings.xml`, replaces elements marked with `data-string`, and prepends a browser-back button to `.main` pages. If browser history has no previous page, the button returns to the root `main.html`.
