@@ -3,12 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title data-string="login_title">응답하라 1998 로그인</title>
-    <link rel="stylesheet" href="../Inbox/main.css">
+    <title>응답하라 1998 로그인</title>
+    <link rel="stylesheet" href="../1979/inbox/main.css">
     <script src="../src/strings.js" defer></script>
     <script src="login.js" defer></script>
 </head>
-<body class="portal-page">
+<body class="portal-page login-page">
     <main class="portal-shell">
         <div class="portal-topbar">
             <span data-string="portal_service">PC COMMUNICATION SERVICE</span>
@@ -17,8 +17,8 @@
 
         <header class="portal-header">
             <p class="portal-kicker" data-string="portal_kicker">SINCE 1998 · NOW CONNECTING</p>
-            <h1 id="login-heading" data-string="login_heading">회원 로그인</h1>
-            <p class="portal-subtitle" data-string="login_description">ID와 비밀번호를 입력해 접속하세요.</p>
+            <h1 id="login-heading">로그인</h1>
+            <p class="portal-subtitle">ID와 비밀번호를 입력하세요.</p>
         </header>
 
         <div class="portal-rule" aria-hidden="true"></div>
@@ -26,25 +26,23 @@
         <section class="portal-grid login-grid" aria-labelledby="login-heading">
             <form id="login-form" class="login-form">
                 <label class="login-field" for="login-id">
-                    <span data-string="login_id_label">ID</span>
-                    <input id="login-id" name="userId" type="text" autocomplete="username" required>
+                    <span>ID</span>
+                    <input id="login-id" name="userId" type="text" placeholder="가입시에 입력한 ID 혹은 이메일을 입력하세요." autocomplete="username" required>
                 </label>
                 <label class="login-field" for="login-password">
-                    <span data-string="login_password_label">비밀번호</span>
-                    <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+                    <span>비밀번호</span>
+                    <input id="login-password" name="password" type="password" placeholder="운영자에게 문의하세요." autocomplete="current-password" required>
                 </label>
-                <p id="login-error" class="login-error" data-string="login_error" role="alert" hidden>비밀번호가 올바르지 않습니다.</p>
-                <button class="portal-enter login-submit" type="submit">
-                    <span class="portal-enter-number" data-string="login_submit">로그인</span>
-                    <span class="portal-enter-arrow" aria-hidden="true">&gt;</span>
+                <p id="login-error" class="login-error" role="alert" hidden>ID 또는 비밀번호가 올바르지 않습니다.</p>
+                <button class="login-submit" type="submit">
+                    <span data-string="login_submit">로그인</span>
                 </button>
             </form>
         </section>
 
-        <div class="portal-prompt"><span data-string="portal_prompt">명령을 선택하세요</span><span class="portal-caret" aria-hidden="true">_</span></div>
         <footer class="portal-footer">
-            <a class="login-back" href="../" data-string="login_back">대문으로 돌아가기</a>
-            <span data-string="site_address">www.shsright2027.com</span>
+            <a class="login-back" href="../">대문으로 돌아가기</a>
+            <a data-string="site_address">www.shsright2027.com</a>
         </footer>
     </main>
 </body>

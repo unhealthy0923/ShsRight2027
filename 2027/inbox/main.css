@@ -1,0 +1,10 @@
+﻿@import url("../../src/retro.css");
+/* Keep the detail title and command footer evenly spaced around the rules. */
+
+.main.bbs-menu-shell {
+    padding-bottom: 2px;
+}
+
+.bbs-command-footer hr {
+    margin: 2px 0;
+}

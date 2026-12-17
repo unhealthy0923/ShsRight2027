@@ -15,8 +15,8 @@ The user's attached PC-communications screen is the source of truth for all futu
 - Continue using the shared stylesheet `src/retro.css` so the same palette applies across every page.
 
 ## Title Page
+The root `index.html` acts as a service title page inside the monitor image at `images/1a315a6d498d2fac165af98d1408e08d.jpg`. The area outside the monitor image is white; the photo's blank display area is overlaid with the navy signup page. Keep the page usable on mobile with a scrollable display overlay and readable text (at least 14px for body and menu copy). The image provides the white CRT bezel, speaker grilles, controls, and stand. Keep the existing navy-and-white interface treatment inside the screen. The title page shows the signup action without the command prompt. The primary action is `응답하라 1998 가입신청`, opening the configured external form in a new tab. Do not restore an immediate redirect or a direct-connect button unless requested.
 
-The root `index.html` acts as a service title page inside the monitor image at `images/1a315a6d498d2fac165af98d1408e08d.jpg`. The area outside the monitor image is white; the photo's blank display area is overlaid with the navy login entry page. Keep the page usable on mobile with a scrollable display overlay and readable text (at least 14px for body and menu copy). The image provides the white CRT bezel, speaker grilles, controls, and stand. Keep the existing navy-and-white interface treatment inside the screen. The title page shows a login action without the command prompt. The primary action is `응답하라 1998 로그인`, linking to `login/index.html`. Do not restore an immediate redirect or expose the signup form unless requested.
 
 ## Shared Interaction and Content
 

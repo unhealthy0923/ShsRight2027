@@ -1,15 +1,16 @@
 const scriptUrl = new URL(document.currentScript.src);
 const resourceUrl = new URL("strings.xml", scriptUrl);
+const siteFolder = window.location.pathname.split("/").includes("2027") ? "2027" : "1979";
 const main = document.querySelector(".main");
 
-if (main) {
+if (main && !main.hasAttribute("data-no-back-button")) {
     const backButton = document.createElement("button");
-    const homeUrl = new URL("../Inbox/main.html", scriptUrl);
+    const homeUrl = new URL(`../${siteFolder}/inbox/main.html`, scriptUrl);
 
     backButton.type = "button";
     backButton.className = "back-button";
     backButton.dataset.string = "back_button";
-    backButton.textContent = "BACK";
+    backButton.textContent = "뒤로가기";
     backButton.setAttribute("aria-label", "Back");
     backButton.addEventListener("click", () => {
         if (window.history.length > 1) {
@@ -38,8 +39,18 @@ if (pageContainer) {
     connectionHeading.dataset.string = "connection_info_title";
     connectionHeading.textContent = "접속 정보";
 
-    connectionUser.dataset.string = "connection_user";
-    connectionUser.textContent = "접속자 : 해숭이";
+    const isPortalPage = document.body.classList.contains("portal-page");
+    const is2027Page = siteFolder === "2027" && !isPortalPage;
+    connectionUser.dataset.string = isPortalPage
+        ? "login_connection_user"
+        : is2027Page
+            ? "connection_user_2027"
+            : "connection_user";
+    connectionUser.textContent = isPortalPage
+        ? "접속자 : GUEST"
+        : is2027Page
+            ? "접속자 : 2027셩뷘♡"
+            : "접속자 : 해숭이";
 
     connectionInfo.append(connectionHeading, connectionUser);
     pageContainer.append(connectionInfo);

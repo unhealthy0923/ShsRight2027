@@ -3,12 +3,11 @@
 <html>
 <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title data-string="site_title">응답하라 1998</title>
     <link rel="stylesheet" type="text/css" href="../main.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap" rel="stylesheet">
-    <script src="../../src/strings.js" defer></script>
+    <script src="../../../src/strings.js" defer></script>
+    <script src="../../../src/posts.js" defer></script>
 
 </head>
 <body>
@@ -20,16 +19,16 @@
             <thead>
                 <tr>
                     <th scope="col" data-string="table_number">번호</th>
-                    <th scope="col" data-string="table_prefix">말머리</th>
                     <th scope="col" data-string="table_title">제목</th>
                     <th scope="col" data-string="table_sender">발신자</th>
                 </tr>
             </thead>
-            <tbody></tbody>
+            <tbody data-post-list="posts.json" data-post-detail-url="post.html"></tbody>
         </table>
+        <p class="post-status" data-post-status role="status" hidden></p>
         <hr size="2" color="white">
         <div data-string="footer_prompt">정보찾기(FIND,FF) 직접이동(GO) 재접속(LOG) 접속종료(X,BYE) 기타(Z)</div>
-        <div data-string="footer_selection">&gt;선택</div>
+
     </div>
     
 </body>

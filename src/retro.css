@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "DungGeunMo";
+    src: url("./DungGeunMo.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     color-scheme: dark;
     --screen: #000080;
@@ -26,7 +34,7 @@ body {
     background-color: var(--screen);
     background-image: none;
     color: var(--text);
-    font-family: Consolas, "D2Coding", "Courier New", monospace;
+    font-family: "DungGeunMo", monospace;
     font-size: 16px;
     line-height: 1.65;
 }
@@ -51,6 +59,7 @@ body {
 }
 
 [data-string="site_tagline"] {
+    margin-bottom: 20px;
     color: var(--link);
     font-size: 14px;
 }
@@ -94,7 +103,7 @@ h1 {
 
 hr {
     height: 1px;
-    margin: 20px 0;
+    margin: 0px;
     border: 0;
     border-top: 1px dashed var(--rule);
 }
@@ -121,7 +130,6 @@ button {
     flex-wrap: wrap;
     align-items: center;
     gap: 4px 14px;
-    margin-top: 12px;
     padding-top: 8px;
     border-top: 1px solid var(--rule);
     color: var(--text);
@@ -298,6 +306,10 @@ body.landing-page .portal-grid {
     font-size: 14px;
 }
 
+.portal-grid h2.portal-menu-login {
+    margin-top: 12px;
+}
+
 .portal-enter {
     width: fit-content;
     max-width: 100%;
@@ -370,12 +382,21 @@ body.landing-page .portal-grid {
 
 .login-submit {
     width: fit-content;
-    min-width: 160px;
+    min-width: 0;
 }
 
 .login-back {
     display: inline-block;
     margin-top: 18px;
+}
+
+.login-page .portal-footer {
+    flex-direction: row;
+    align-items: center;
+}
+
+.login-page .login-back {
+    margin-top: 0;
 }
 
 .portal-prompt {
@@ -409,6 +430,7 @@ button:hover {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
     gap: 8px;
+    margin : 10px;
 }
 
 .menu > div {
@@ -431,7 +453,6 @@ button:hover {
     width: min(100%, 820px);
     margin: 16px auto;
     padding: 18px 22px;
-    border-left: 2px solid var(--link);
     background: var(--panel-inset);
     font-size: 16px;
     line-height: 1.95;
@@ -461,7 +482,6 @@ button:hover {
 .bbs-menu-shell {
     display: flex;
     flex-direction: column;
-    gap: 12px;
 }
 
 .bbs-menu-topbar {
@@ -478,10 +498,14 @@ button:hover {
 }
 
 .bbs-menu-heading {
-    margin: 0;
+    margin: 8px 0px 8px 0px;
     font-size: 20px;
     font-weight: 400;
-    text-align: center;
+    text-align: left;
+}
+
+.post-detail .bbs-menu-heading {
+    display: block;
 }
 
 .bbs-service-menu {
@@ -512,6 +536,7 @@ button:hover {
     display: grid;
     grid-template-columns: 84px minmax(0, 1fr);
     gap: 14px;
+    margin: 20px;
     align-items: start;
 }
 
@@ -549,9 +574,6 @@ button:hover {
     margin-top: auto;
 }
 
-.bbs-command-footer hr {
-    margin: 8px 0;
-}
 
 .bbs-command-footer p {
     margin: 0;
@@ -584,11 +606,39 @@ button:hover {
 }
 
 .post-list th:nth-child(2) {
-    width: 18%;
+    width: auto;
 }
 
 .post-list th:last-child {
     width: 20%;
+}
+
+.post-detail-meta {
+    margin: 0;
+    border-top: 1px solid var(--rule);
+}
+
+.post-detail-meta > div {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px dotted var(--rule);
+}
+
+.post-detail-meta dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.post-detail-content {
+    min-height: 180px;
+    white-space: pre-wrap;
+}
+
+.post-empty-content,
+.post-status {
+    margin: 12px 0;
 }
 
 .sent-post-list th:nth-child(2) {
@@ -626,7 +676,7 @@ body.reading .text {
 @media (max-width: 680px) {
     body {
         padding: 10px;
-        font-size: 15px;
+        font-size: 16px;
     }
 
     .main {
@@ -641,18 +691,18 @@ body.reading .text {
     .title_right {
         position: static;
         margin: 8px 0 12px;
+        font-size: 14px;
         text-align: left;
     }
 
     .text {
         padding: 14px 12px;
-        font-size: 15px;
     }
 
     .post-list th,
     .post-list td {
         padding: 8px 4px;
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .post-list th:first-child {
@@ -660,7 +710,7 @@ body.reading .text {
     }
 
     .post-list th:nth-child(2) {
-        width: 18%;
+        width: auto;
     }
 
     .post-list th:last-child {
@@ -679,11 +729,11 @@ body.reading .text {
     }
 
     .bbs-notice h2 {
-        font-size: 14px;
+        font-size: 16px;
     }
 
     .bbs-notice p {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .portal-grid {
@@ -705,8 +755,12 @@ body.reading .text {
         font-size: clamp(22px, 7vw, 30px);
     }
 
-    body.landing-page .portal-kicker {
-        font-size: 11px;
+    .portal-kicker {
+        font-size: 14px;
+    }
+
+    .portal-footer {
+        font-size: 14px;
     }
 
     body.landing-page .portal-menu > p,
@@ -714,6 +768,14 @@ body.reading .text {
     body.landing-page .portal-enter,
     body.landing-page .portal-footer {
         font-size: 14px;
+    }
+
+    .portal-topbar {
+        font-size: 14px;
+    }
+
+    .connection-info {
+        font-size: 16px;
     }
 
     body.landing-page .portal-grid {
@@ -761,7 +823,7 @@ body.reading .text {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: auto;
+    margin-top: 20px;
 }
 
 .bbs-feature-list .bbs-feature {

@@ -68,34 +68,33 @@ Project-related conversation summaries. New entries are appended after substanti
 ## 2026-12-11 — Mobile Title Page Readability
 
 - The user asked to remove the title-page command prompt and make text larger on mobile.
-- Removed the command prompt from the title page only and increased mobile body/menu text and control sizes while retaining the scrollable monitor display. The login page prompt remains unchanged.
 
-## 2026-12-11 — Homepage Login Action
+## 2026-12-12 — Group Mail Pages Under 1979
 
-- The user asked to replace the signup button on the title page with a login button and keep new work off `master`.
-- Changed the title-page action to link to `login/index.html`, updated its copy and strings, and updated the project/design notes. Work remains on `1998_login`; no master commit or push was made.
+- Moved the `inbox`, `sent`, and `menu` folders into `1979/`.
+- Updated page, stylesheet, script, and navigation paths for the new locations; documented the revised structure.
+- Verified the moved routes and shared asset paths, and ran `git diff --check`.
 
-## 2026-12-12 — Four-Column Post Lists
+## 2026-12-12 — Add 2027 Page Tree
 
-- The user requested four post-list categories on the drawing, fanfiction, and other section pages: number, prefix, title, and sender.
-- Replaced the two-column placeholder headers with accessible four-column tables, added shared XML labels and responsive navy/white table styling. Existing section routes remain unchanged.
+- Duplicated the `1979/` inbox, menu, and sent-page structure under `2027/`.
+- Routed the `2027` login password to the new menu and made the shared back button return to the matching inbox.
+- Documented the parallel page trees and validated local page and stylesheet references.
 
-## 2026-12-12 — Connection Footer and Menu Step
+## 2026-12-12 — Set 2027 Visitor Name
 
-- The user requested a bottom connection-info line (`접속자 : 해숭이`) on every page and an intermediate menu page after login.
-- Added the shared connection-info block through `src/strings.js`, created `menu/index.html`, and changed successful login to route there before `main.html`.
+- Changed the shared connection-info line on pages under `2027/` to show `접속자 : 2027혜성부인♡`.
+- Kept the `1979/` visitor and login guest labels unchanged.
 
-## 2026-12-12 — Bulletin-Board Menu Design
+## 2026-12-13 — Mobile Typography Consistency
 
-- The user supplied a NowNuri-style menu reference and asked for the intermediate menu screen to match its structure.
-- Recreated the compact status/header bar, numbered section links, HOT/INFO notices, framed main-menu link, and command footer using the existing navy/white theme. The menu links to the existing drawing, fanfiction, video, and main pages.
-
-## 2026-12-11 — Video Menu Label
-
-- The user asked to rename the main-menu item `3. 기타` to `3. 영상`.
-- Changed the shared menu string only; its existing `other/main.html` destination remains unchanged.
+- Raised shared mobile body text from 15px to 16px and post-list table text from 14px to 16px, including the 2027 message page and other inbox lists.
+- Kept secondary mobile copy at a readable minimum of 14px and raised the connection-info line to 16px.
+- Confirmed pages use the shared `src/retro.css`; ran `git diff --check`.
 
 ## 2026-12-17 — Landing Screen Scrollbar
 
+- The user asked to rename the main-menu item `3. 기타` to `3. 영상`.
+- Changed the shared menu string only; its existing `other/main.html` destination remains unchanged.
 - Made the CRT monitor's landing-page screen show a persistent vertical scrollbar inside the monitor overlay.
 - Styled the scrollbar in the existing navy-and-white palette and validated the stylesheet diff.
