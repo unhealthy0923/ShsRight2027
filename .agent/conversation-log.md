@@ -94,3 +94,8 @@ Project-related conversation summaries. New entries are appended after substanti
 
 - The user asked to rename the main-menu item `3. 기타` to `3. 영상`.
 - Changed the shared menu string only; its existing `other/main.html` destination remains unchanged.
+
+## 2026-12-17 — Landing Screen Scrollbar
+
+- Made the CRT monitor's landing-page screen show a persistent vertical scrollbar inside the monitor overlay.
+- Styled the scrollbar in the existing navy-and-white palette and validated the stylesheet diff.
